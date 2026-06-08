@@ -1,0 +1,17 @@
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\bin\Debug\net10.0\ProductsSystem.BLL.deps.json
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\bin\Debug\net10.0\ProductsSystem.BLL.dll
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\bin\Debug\net10.0\ProductsSystem.BLL.pdb
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\bin\Debug\net10.0\ProductsSystem.Common.dll
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\bin\Debug\net10.0\ProductsSystem.DAL.dll
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\bin\Debug\net10.0\ProductsSystem.DAL.pdb
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\bin\Debug\net10.0\ProductsSystem.Common.pdb
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ProductsSystem.BLL.csproj.AssemblyReference.cache
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ProductsSystem.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ProductsSystem.BLL.AssemblyInfoInputs.cache
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ProductsSystem.BLL.AssemblyInfo.cs
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ProductsSystem.BLL.csproj.CoreCompileInputs.cache
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\Products.8762BDEA.Up2Date
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ProductsSystem.BLL.dll
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\refint\ProductsSystem.BLL.dll
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ProductsSystem.BLL.pdb
+C:\Users\3amor\source\repos\ProductsSystem\ProductsSystem.BLL\obj\Debug\net10.0\ref\ProductsSystem.BLL.dll

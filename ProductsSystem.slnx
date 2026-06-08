@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Common/">
+    <Project Path="ProductsSystem.Common/ProductsSystem.Common.csproj" />
+  </Folder>
+  <Project Path="ProductsSystem.APIs/ProductsSystem.APIs.csproj" />
+  <Project Path="ProductsSystem.BLL/ProductsSystem.BLL.csproj" />
+  <Project Path="ProductsSystem.DAL/ProductsSystem.DAL.csproj" />
+</Solution>
